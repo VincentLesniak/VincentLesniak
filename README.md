@@ -1,53 +1,90 @@
-## Hi there, bienvenue ! 👋
+<div align="center">
 
-I am Vincent Lesniak, student at Epitech Lille, passionate about development, creating innovative solutions & responding to the identified needs of the people around me.
-You can check my linkedin if you want to work with me.
+# Vincent Lesniak
 
-- 🔭 I’m currently focusing on my Epitech Project to validate my current academic year.
-- 🌱 I’m currently learning Laravel et partially React in my group project.
-- 👯 I’m looking for a work-study position in Web Development at 14/09/2026 to 22/10/2027. (rotation: 6 weeks in company / 2 weeks at school)
-- 💬 Ask me about all you want if you are curious to know something about me
-- 📫 How to reach me: [![Email Pro](https://img.shields.io/badge/vincentlesniakpro@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vincentlesniakpro@gmail.com)
-- ⚡ Fun fact: I can talk about my job all the time—to the point of driving my friends crazy—but it's just because I love what I do!
+### Développeur Full-stack & IA · Epitech Lille
+
+**Je conçois des applications web de bout en bout et j'y intègre de l'IA utile : automatisations, agents, LLM.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/VincentLesniak)
+[![Email](https://img.shields.io/badge/vincentlesniakpro@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vincentlesniakpro@gmail.com)
+
+</div>
+
+---
+
+> ### 🎯 Je recherche une alternance Développeur Full-stack / IA
+> 📅 **Disponible dès maintenant**, jusqu'en **octobre 2027**, avec la possibilité de continuer en Pré-MSc puis MSc Epitech (jusqu'en 2030)
+> 🔁 Rythme : **6 semaines en entreprise / 2 semaines à l'école**
+> 📍 Lille · Lens · Douai, permis B et véhiculé
+
+---
+
+## 👋 En bref
+
+- 🎓 Je prépare le **Titre Pro Développeur (RNCP niv. 5)** à la Web@cadémie by Epitech, une formation par projets où l'on livre en équipe sous des deadlines serrées.
+- 🧩 Côté full-stack, je travaille surtout avec **React / Node.js / Express**, **Laravel / Vue.js** et **Java / Spring Boot**, sur MySQL et MongoDB, le tout conteneurisé avec Docker.
+- 🤖 Côté IA, j'automatise avec **n8n**, j'intègre des **LLM** (API, Ollama, MCP) et je développe au quotidien avec un assistant IA (Claude).
+- 🐳 En complément, je m'occupe aussi de l'**infra et de la qualité** : Docker, CI/CD avec GitHub Actions (runners self-hosted), tests (Jest, Cypress), sécurité (JWT, Bcrypt, Zod, protection contre les injections, XSS et CSRF).
+- 🏢 En mai 2026, j'ai fait un stage d'immersion chez **Kyndryl**. Mon tuteur m'a évalué comme un profil pertinent pour une alternance chez eux.
+- 💡 Je porte aussi un projet d'application personnel, dont la marque est déposée. Les détails sont confidentiels pour l'instant.
+- 🎺 Avant le code : dérushage vidéo pour une chaîne de 336k abonnés, gestion de sinistres chez BNP Paribas et 4 ans de direction d'un orchestre de 20 musiciens. J'en ai gardé l'écoute du besoin client, la rigueur et le respect des délais.
+
+---
+
+## 🚀 Projets phares
+
+| Projet | Ce que j'ai fait | Stack |
+|---|---|---|
+| **Agrégateur d'offres d'emploi** | Plateforme full-stack de bout en bout : collecte et normalisation via l'API WeLoveDevs, fonctionnalité IA légère (classification / recommandation) sans API externe non maîtrisée, CI sur runners self-hosted, gestion des rôles | React · Express · MySQL · Docker · n8n · GitHub Actions |
+| **Agrégateur d'actualités IA** | Veille personnalisée sans interface : workflows n8n qui récupèrent des flux RSS, les résument avec un LLM, et authentification par OTP | n8n · Grok · MCP · RSS · API |
+| **Réseau social d'entreprise** | Réseau social interne sécurisé, front et back séparés, API REST | Laravel · Eloquent · Vue.js · MySQL · Tailwind |
+| **Migration vers Spring Boot** | Réécriture complète d'une API back-end en Java tout en restant compatible avec le front existant, sécurité JWT | Java · Spring Boot · JWT · UML |
+| **Plateforme d'apprentissage** | Client-serveur sécurisé avec des panels d'administration à plusieurs niveaux | React · Express · MongoDB · Node.js |
+| **LogNote** *(en cours)* | Gestion des inscriptions et des élèves pour les écoles de musique, avec automatisations n8n | React · Node.js · MongoDB · n8n · Docker |
+| **[AssertivenessProject](https://vincentlesniak.github.io/AssertivenessProject/)** | Outil d'auto-diagnostic d'assertivité pour particuliers et entreprises | JavaScript · HTML · CSS |
+
+---
+
+## 🛠️ Stack
+
+**Front-end**
+<br>
+<img src="https://skillicons.dev/icons?i=react,vue,js,html,css,tailwind,bootstrap,figma" />
+
+**Back-end & bases de données**
+<br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,java,spring,mysql,mongodb,redis" />
+
+**Infra & qualité**
+<br>
+<img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,linux,bash,postman,vscode,wordpress" />
+
+**IA & automatisation**
+<br>
+[![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)](https://n8n.io/)
+[![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)](https://ollama.com/)
+[![MCP](https://img.shields.io/badge/MCP-191919?style=flat-square)](https://modelcontextprotocol.io/)
+[![LLM APIs](https://img.shields.io/badge/LLM%20APIs-412991?style=flat-square)](#)
+[![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-6E40C9?style=flat-square)](#)
+[![Claude](https://img.shields.io/badge/Dev%20augmenté%20par%20IA-D97757?style=flat-square&logo=anthropic&logoColor=white)](#)
+
+**Méthodes** : MVC · API REST · POO / SOLID · Clean Code · tests unitaires · Agile (Kanban, GitHub Projects) · code review et PR
+
+---
+
+## 🧠 Roadmap IA
+
+- [x] Automatisation de workflows avec LLM (n8n, MCP)
+- [x] Prompt engineering et LLM en local (Ollama)
+- [ ] **Q1 2027** : function calling, RAG (bases), intégration d'API LLM en Python / JS
+- [ ] **Q2 2027** : LangChain / LlamaIndex, bases vectorielles (Chroma, FAISS), agents ReAct, déploiement avec FastAPI / Streamlit
+---
 
 <div align="center">
 
-### 🌱 En cours d'apprentissage & À venir
-[![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/docs)
+💬 *Fun fact : je peux parler de mon métier pendant des heures, au point d'épuiser mes amis. C'est simplement que j'adore ce que je fais.*
 
+**Vous cherchez un alternant motivé en full-stack et IA ? [Écrivez-moi](mailto:vincentlesniakpro@gmail.com) 🚀**
 
-### 🎨 Front-end & Design
-[![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/fr/docs/Web/HTML)
-[![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://react.dev/)
-[![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/fr/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)](https://developer.mozilla.org/fr/docs/Web/JavaScript)
-[![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/docs/)
-[![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/docs)
-[![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)](https://help.figma.com/)
-
-### ⚙️ Back-end & Base de données
-[![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/manual/fr/)
-[![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com/docs)
-[![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)](https://dev.java/)
-[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)](https://spring.io/projects/spring-boot)
-[![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)](https://hibernate.org/)
-[![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white)](https://dev.mysql.com/doc/)
-[![CI/CD](https://img.shields.io/badge/CI%2FCD-%232088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white)](https://en.wikipedia.org/wiki/CI/CD)
-
-### 🛠️ Outils, Serveurs, OS & more
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org/)
-[![GNU Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/manual/)
-[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://learning.postman.com/docs/)
-[![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/doc)
-[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://docs.github.com/)
-[![Dompdf](https://img.shields.io/badge/Dompdf-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://github.com/dompdf/dompdf/wiki)
-[![Jekyll](https://img.shields.io/badge/jekyll-%23CC0000.svg?style=for-the-badge&logo=jekyll&logoColor=white)](https://jekyllrb.com/docs/)
-[![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)](https://docs.docker.com/)
-[![VS Code](https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/docs)
-[![Architecture MVC](https://img.shields.io/badge/Architecture%20MVC-%230275d8.svg?style=for-the-badge)](https://developer.mozilla.org/fr/docs/Glossary/MVC)
-[![POO](https://img.shields.io/badge/POO%20(Objet)-%238511FA.svg?style=for-the-badge)](https://developer.mozilla.org/fr/docs/Learn/JavaScript/Objects/Object-oriented_programming)
-[![Architecture API REST](https://img.shields.io/badge/Architecture%20API%20REST-%23009639.svg?style=for-the-badge)](https://developer.mozilla.org/fr/docs/Glossary/REST)
-[![Consommation d'API](https://img.shields.io/badge/Consommation%20API-%231572B6.svg?style=for-the-badge)](https://developer.mozilla.org/fr/docs/Web/API/Fetch_API)
-[![Authentification API](https://img.shields.io/badge/Authentification%20API-%23D42029.svg?style=for-the-badge)](https://developer.mozilla.org/fr/docs/Web/HTTP/Authentication)
-  
 </div>
